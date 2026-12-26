@@ -8,7 +8,7 @@ This portfolio highlights my technical skills, academic background, and end-to-e
 
 ## 👩‍💻 About Me
 
-I am **Bora Sonali**, currently pursuing a **Master’s degree in Information Technology** at the *International Institute of Information Technology, Hyderabad*.
+I am **Bora Sonali**, currently pursuing a **Master’s degree (M.S.) in Data Science** at the *International Institute of Information Technology, Hyderabad*.
 
 I have a strong foundation in computer science and a passion for building **intelligent systems and real-world applications**.
 
@@ -79,8 +79,8 @@ Graph-based shortest path and cost optimization system.
 ### 🎨 Magic Metaphors
 Creative AI storytelling application built with Streamlit.
 
-### 🔐 Secure Login System
-Full-stack authentication system with security and session control.
+### 🔐 Simple Login System
+Learning project: sign-up and login with a temporary lockout after failed attempts.
 
 ---
 
@@ -101,7 +101,7 @@ cd portfolio
 
 ---
 📫 Contact
-Email: sonali.100508@google.com
+Email: sonali.100508@gmail.com
 
 ---
 📌 License
