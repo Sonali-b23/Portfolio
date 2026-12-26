@@ -70,17 +70,11 @@ Deep learning model for MRI-based tumor detection using PyTorch.
 ### 🔗 Hybrid GraphRAG System
 Combines Neo4j graph traversal with vector similarity search for intelligent retrieval.
 
-### 🎵 AI Music Generation (RNN)
-LSTM-based model generating music using ABC notation.
-
 ### 🚇 Hyderabad Metro Navigation System
 Graph-based shortest path and cost optimization system.
 
 ### 🎨 Magic Metaphors
 Creative AI storytelling application built with Streamlit.
-
-### 🔐 Simple Login System
-Learning project: sign-up and login with a temporary lockout after failed attempts.
 
 ---
 
